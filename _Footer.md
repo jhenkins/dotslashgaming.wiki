@@ -1,1 +1,6 @@
-Custom footer.
+
+***
+
+## Custom footer
+
+***
